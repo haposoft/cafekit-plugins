@@ -1,6 +1,6 @@
 # CafeKit plugins
 
-Release builds of the CafeKit plugins for Claude Code and Codex CLI, version 0.18.3.
+Release builds of the CafeKit plugins for Claude Code and Codex CLI, version 0.18.4.
 Source, issues and changelog: https://github.com/haposoft/cafekit
 
 ## Claude Code
@@ -19,7 +19,7 @@ codex plugin add cf@cafekit
 
 Then run `$cf-setup-agents` once in Codex to install the CafeKit agents.
 
-To pin a release on Codex, add the tag: `codex plugin marketplace add haposoft/cafekit-plugins@v0.18.3`.
+To pin a release on Codex, add the tag: `codex plugin marketplace add haposoft/cafekit-plugins@v0.18.4`.
 
 ## Moving from the npx install
 
